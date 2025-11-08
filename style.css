@@ -1,0 +1,140 @@
+/* --- 기본 설정 --- */
+body { 
+    font-family: sans-serif; 
+    text-align: center; 
+    margin: 0; 
+    padding: 0; 
+}
+
+/* 헤더 스타일 */
+header { 
+    padding: 15px; 
+    background-color: #D9EAFD; 
+    color: #333; 
+    border-bottom: 1px solid #c0d9e9;
+}
+
+/* 버튼 기본 스타일 및 중앙 정렬 */
+button { 
+    padding: 12px 25px; 
+    margin: 10px 5px; 
+    cursor: pointer; 
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    display: inline-block; 
+}
+
+/* 인트로 일러스트 영역 스타일 */
+.halmang-illustration {
+    margin: 20px 0;
+}
+
+/* --- 메인 미션 화면 중앙 정렬 및 바우처 중앙 정렬 --- */
+#main-mission-screen {
+    display: flex; /* flex 컨테이너로 설정 */
+    flex-direction: column; /* 세로 방향으로 아이템 배치 */
+    align-items: center; /* 가로축 중앙 정렬 */
+    width: 100%;
+}
+
+#mission-status-list {
+    max-width: 400px;
+    width: 90%;
+    margin: 10px auto; 
+    text-align: center; 
+}
+
+#reward-section {
+    max-width: 400px;
+    width: 90%;
+    margin: 10px auto;
+    text-align: center; /* 내부 콘텐츠(이미지, 버튼) 중앙 정렬 */
+}
+
+#reward-section img {
+    display: block; /* 이미지를 블록 요소로 만들어 margin: auto가 작동하게 함 */
+    margin: 10px auto; /* 이미지 자체를 가운데 정렬 */
+}
+/* ------------------------------------------------------------------ */
+
+
+/* --- 모달 스타일 (동일하게 유지) --- */
+.modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 450px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 미션 설명/퀴즈 텍스트 스타일 */
+.mission-text {
+    margin: 15px 0 25px 0;
+    padding: 0 10px;
+    line-height: 1.5;
+    font-size: 0.95em;
+    color: #555;
+    text-align: center;
+}
+
+/* --- 퀴즈 입력 필드 스타일 --- */
+#quiz-answer-input {
+    padding: 10px; 
+    margin: 10px 0; 
+    width: 80%; 
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+/* --- 카메라 피드 스타일 (Step 4) --- */
+#camera-preview {
+    width: 100%;
+    height: auto;
+    max-height: 40vh; 
+    background-color: #333;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Step 4 버튼 정렬 */
+#step-4 {
+    display: flex;
+    flex-direction: column; 
+    width: 100%;
+    align-items: center;
+}
+
+/* 버튼 색상 예시 */
+#start-quiz-btn, #continue-after-quiz-btn { /* '다음 단계로' 버튼 추가 */
+    background-color: #1e88e5; 
+    color: white;
+}
+#start-auth-btn {
+    background-color: #f4511e; 
+    color: white;
+}
+#take-photo-btn {
+    background-color: #f0f0f0;
+    color: #333;
+}
+#collect-item-btn {
+    background-color: #4CAF50; 
+    color: white;
+}
